@@ -1,0 +1,63 @@
+# ========================
+# OS & Editor Junk
+# ========================
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# ========================
+# Python ignores
+# ========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+env/
+venv/
+.Python
+
+# Ignore local DB in voucher_demo
+voucher_demo/data.db
+
+# ========================
+# Flutter / Dart ignores (inside greenguardianapp)
+# ========================
+greenguardianapp/.dart_tool/
+greenguardianapp/.packages
+greenguardianapp/.flutter-plugins
+greenguardianapp/.flutter-plugins-dependencies
+greenguardianapp/pubspec.lock
+
+# Flutter build outputs
+greenguardianapp/build/
+greenguardianapp/ios/Flutter/Flutter.framework
+greenguardianapp/ios/Flutter/Flutter.podspec
+greenguardianapp/ios/Pods/
+greenguardianapp/ios/.symlinks/
+greenguardianapp/ios/Flutter/ephemeral/
+greenguardianapp/ios/Runner.xcworkspace/
+greenguardianapp/windows/flutter/
+greenguardianapp/windows/CMakeFiles/
+greenguardianapp/linux/build/
+
+# Android/Gradle stuff
+greenguardianapp/android/.gradle/
+greenguardianapp/android/captures/
+greenguardianapp/android/.idea/
+greenguardianapp/android/local.properties
+greenguardianapp/android/key.properties
+greenguardianapp/android/.cxx/
+
+# ========================
+# Logs
+# ========================
+*.log
+
+# ========================
+# Custom Project Excludes
+# ========================
+sample_images/

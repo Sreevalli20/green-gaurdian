@@ -1,0 +1,24 @@
+name: green_guardian
+description: A GreenGuardian offline demo app
+publish_to: 'none'
+version: 1.0.0+1
+environment:
+  sdk: ">=2.19.0 <3.0.0"
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: any
+  path_provider: any
+  tflite_flutter: any
+  tflite_flutter_helper: any
+  image_picker: any
+  flutter_local_notifications: any
+  qr_flutter: any
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/model/waste_model.tflite
+    - assets/images/
